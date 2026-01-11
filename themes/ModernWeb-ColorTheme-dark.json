@@ -1,0 +1,107 @@
+{
+  "name": "Modern Web Dark",
+  "type": "dark",
+  "colors": {
+    "focusBorder": "#6366f1",
+    "foreground": "#e2e8f0",
+    "disabledForeground": "#94a3b8",
+    "widget.shadow": "#00000040",
+    "selection.background": "#4f46e540",
+    "descriptionForeground": "#94a3b8",
+    "errorForeground": "#f87171",
+    
+    "activityBar.background": "#0f172a",
+    "activityBar.foreground": "#cbd5e1",
+    "activityBar.activeBorder": "#6366f1",
+    "activityBarBadge.background": "#6366f1",
+    
+    "sideBar.background": "#1e293b",
+    "sideBar.foreground": "#cbd5e1",
+    "sideBarSectionHeader.background": "#1e293b",
+    "sideBarSectionHeader.foreground": "#f8fafc",
+    
+    "editor.background": "#0f172a",
+    "editor.foreground": "#e2e8f0",
+    "editor.lineHighlightBackground": "#1e293b80",
+    "editorCursor.foreground": "#6366f1",
+    
+    "tab.activeBackground": "#0f172a",
+    "tab.activeForeground": "#f8fafc",
+    "tab.border": "#1e293b",
+    "tab.hoverBackground": "#1e293b",
+    
+    "statusBar.background": "#0f172a",
+    "statusBar.foreground": "#94a3b8",
+    "statusBarItem.hoverBackground": "#1e293b",
+    
+    "titleBar.activeBackground": "#0f172a",
+    "titleBar.activeForeground": "#f8fafc",
+    "titleBar.inactiveBackground": "#0f172a99"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": "comment",
+      "settings": {
+        "foreground": "#64748b",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": "string",
+      "settings": {
+        "foreground": "#34d399"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": "keyword",
+      "settings": {
+        "foreground": "#f472b6",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#60a5fa"
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": "variable",
+      "settings": {
+        "foreground": "#e2e8f0"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": "constant.numeric",
+      "settings": {
+        "foreground": "#fbbf24"
+      }
+    }
+  ],
+  "semanticTokenColors": {
+    "type": {
+      "foreground": "#22d3ee"
+    },
+    "class": {
+      "foreground": "#a78bfa"
+    },
+    "interface": {
+      "foreground": "#34d399"
+    },
+    "enumMember": {
+      "foreground": "#fbbf24"
+    },
+    "parameter": {
+      "foreground": "#e2e8f0"
+    }
+  }
+}

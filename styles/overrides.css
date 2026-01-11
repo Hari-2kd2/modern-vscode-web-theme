@@ -1,0 +1,5 @@
+/* Custom overrides */
+:root {
+  --modern-radius: 12px; /* Larger border radius */
+  --modern-primary: #8b5cf6; /* Custom primary color */
+}

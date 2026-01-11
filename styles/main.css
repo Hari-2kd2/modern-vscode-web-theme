@@ -1,0 +1,181 @@
+/* Modern Web-like VS Code Theme - Main Stylesheet */
+
+:root {
+  --modern-radius: 8px;
+  --modern-transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --modern-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --modern-elevation: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Typography - Web-like font stack */
+.monaco-workbench {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Activity Bar - Modern sidebar design */
+.monaco-workbench .activitybar {
+  width: 72px !important;
+  background: linear-gradient(180deg, var(--activityBar-background) 0%, rgba(15, 23, 42, 0.95) 100%) !important;
+  backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.monaco-workbench .activitybar .action-item {
+  margin: 8px !important;
+  border-radius: var(--modern-radius) !important;
+  transition: var(--modern-transition) !important;
+}
+
+.monaco-workbench .activitybar .action-item:hover {
+  background: rgba(99, 102, 241, 0.1) !important;
+  transform: translateY(-1px);
+}
+
+.monaco-workbench .activitybar .action-item.checked {
+  background: rgba(99, 102, 241, 0.15) !important;
+  border-left: 3px solid #6366f1 !important;
+}
+
+/* Tabs - Website-like tab design */
+.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab {
+  height: 40px !important;
+  padding: 0 20px !important;
+  border-radius: var(--modern-radius) var(--modern-radius) 0 0 !important;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  margin-right: 2px !important;
+  transition: var(--modern-transition) !important;
+}
+
+.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab:hover {
+  background: rgba(99, 102, 241, 0.05) !important;
+  border-color: rgba(99, 102, 241, 0.2) !important;
+}
+
+.monaco-workbench .part.editor > .content .editor-group-container > .title .tabs-container > .tab.active {
+  background: var(--editor-background) !important;
+  border-color: rgba(99, 102, 241, 0.3) !important;
+  border-bottom-color: var(--editor-background) !important;
+  box-shadow: var(--modern-shadow);
+  position: relative;
+  z-index: 1;
+}
+
+/* Sidebar - Modern content panel */
+.monaco-workbench .sidebar {
+  background: var(--sideBar-background) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.monaco-workbench .explorer-viewlet .monaco-list .monaco-list-row {
+  border-radius: 4px !important;
+  margin: 2px 12px !important;
+  transition: var(--modern-transition) !important;
+}
+
+.monaco-workbench .explorer-viewlet .monaco-list .monaco-list-row:hover {
+  background: rgba(99, 102, 241, 0.05) !important;
+}
+
+/* Status Bar - Minimal footer */
+.monaco-workbench .part.statusbar {
+  height: 32px !important;
+  background: var(--statusBar-background) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+  font-size: 12px !important;
+  padding: 0 20px !important;
+}
+
+.statusbar-item {
+  padding: 0 12px !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  transition: var(--modern-transition) !important;
+}
+
+.statusbar-item:hover {
+  background: rgba(99, 102, 241, 0.05) !important;
+}
+
+/* Editor - Enhanced spacing */
+.monaco-editor {
+  padding: 20px !important;
+}
+
+.monaco-editor .margin {
+  background: transparent !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.monaco-editor .line-numbers {
+  color: #64748b !important;
+  font-feature-settings: 'tnum' !important;
+}
+
+/* Minimap - Modern styling */
+.monaco-editor .minimap {
+  opacity: 0.7 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.monaco-editor .minimap:hover {
+  opacity: 1 !important;
+}
+
+/* Input fields - Web-like forms */
+.monaco-workbench input,
+.monaco-workbench select,
+.monaco-workbench textarea {
+  border-radius: var(--modern-radius) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  padding: 8px 12px !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  transition: var(--modern-transition) !important;
+}
+
+.monaco-workbench input:focus,
+.monaco-workbench select:focus,
+.monaco-workbench textarea:focus {
+  outline: none !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+}
+
+/* Scrollbars - Modern thin scrollbars */
+.monaco-scrollable-element > .scrollbar > .slider {
+  background: rgba(99, 102, 241, 0.3) !important;
+  border-radius: 3px !important;
+  width: 6px !important;
+}
+
+.monaco-scrollable-element > .scrollbar > .slider:hover {
+  background: rgba(99, 102, 241, 0.5) !important;
+}
+
+/* Panel - Bottom panel styling */
+.monaco-workbench .part.panel {
+  background: var(--panel-background) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Accessibility: High contrast support */
+@media (prefers-contrast: high) {
+  .monaco-workbench {
+    --modern-radius: 0px;
+    --modern-shadow: none;
+  }
+  
+  .monaco-workbench .activitybar {
+    border-right: 2px solid currentColor !important;
+  }
+}
+
+/* Accessibility: Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  .monaco-workbench * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

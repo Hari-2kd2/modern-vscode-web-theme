@@ -1,0 +1,10 @@
+{
+  "name": "Modern Web Light",
+  "type": "light",
+  "colors": {
+    "editor.background": "#f8fafc",
+    "editor.foreground": "#1e293b",
+    "activityBar.background": "#f1f5f9",
+    "sideBar.background": "#ffffff"
+  }
+}
